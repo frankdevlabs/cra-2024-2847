@@ -46,6 +46,7 @@ The repo deliberately separates three layers so that links stay stable over time
 - **[`docs/instruments/related-instruments.md`](docs/instruments/related-instruments.md)** — amended and related law.
 - **[`docs/reporting-standard.md`](docs/reporting-standard.md)** — how the status pages are written.
 - **[`sources/README.md`](sources/README.md)** — the document register.
+- **Dutch memo** (private; needs access) — [Memo CRA: stand van zaken 29 december 2026](https://claude.ai/artifact/RMUKSSAT2z2tDm3rYjY8MR).
 
 ---
 
