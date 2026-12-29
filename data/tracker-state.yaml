@@ -5,5 +5,181 @@
 # same T1-*/T2-*/T3-* codes. STATUS.md's "As of" date = this file's `last_run`.
 #
 # Ships EMPTY — the first tracker run populates it. Nothing to seed by hand.
-last_run: null
-sources: {}
+last_run: 2026-12-29T19:39:00Z
+sources:
+  T1-01:
+    seen_refs:
+      - "02020L1828-20280920"
+      - "02024R2847-20241120"
+      - "32024R2847R(01)"
+      - "32024R2847R(02)"
+      - "32024R2847R(03)"
+      - "32024R2847R(04)"
+      - "32024R2847R(05)"
+      - "32024R2847R(06)"
+      - "32024R2847R(07)"
+      - "32024R2847R(08)"
+      - "32025R0327"
+      - "32025R1535"
+      - "32025R2392"
+      - "32026R0881"
+      - "52026IP0022"
+      - "52026PC0590"
+      - "52026XC06013"
+    last_seen_at: 2026-12-29T19:39:00Z
+  T1-02:
+    last_seen_hash: "sha256:13eb0655e5aa31636dc35060e8cdcedbf0052bba6896677d86d8b1bb01a490cf"
+    last_seen_at: 2026-12-29T19:39:00Z
+  T1-03:
+    last_seen_hash: "sha256:a58b4e3879291f19b07e8f3479a856505aae9d0038e9c5b8cf45d30dd581cce3"
+    last_seen_at: 2026-12-29T19:39:00Z
+  T1-04:
+    last_seen_hash: "sha256:e9b5f40c9003eb2b68f4188736083dca2cbec4d927fca1039d5749bed681c9b3"
+    last_seen_at: 2026-12-29T19:39:00Z
+  T1-05:
+    last_seen_hash: "sha256:b054d51aa48aeb0b2c95a76faa697e5333acc90436da51c57d7be6c6655fa910"
+    last_seen_at: 2026-12-29T19:39:00Z
+  T1-06:
+    last_seen_hash: "sha256:38bf64889210e2a1f5a2fed2f6e026e04097aa6f2c163fa7ee7b6951d1b96056"
+    last_seen_at: 2026-12-29T19:39:00Z
+  T1-07:
+    last_seen_hash: "sha256:a33fad21232410e2865f7aa1ff3bdc72123ac1aca4c5606fc14bf4ec92e1324b"
+    last_seen_at: 2026-12-29T19:39:00Z
+  T1-08:
+    last_seen_hash: "sha256:09f871e43067962b30af6d630fa453a8d43a3acbb20be1b5f1050c498446e02f"
+    last_seen_at: 2026-12-29T19:39:00Z
+  T1-09:
+    last_seen_hash: "sha256:117bdd338120cc4ddd49ac6ff8e5e19ec8edfea45a0394c2a91d2f87bbea9369"
+    last_seen_at: 2026-12-29T19:39:00Z
+  T1-10:
+    seen_refs:
+      - "blg-1229785"
+      - "blg-1229786"
+      - "blg-1229787"
+      - "blg-1229788"
+      - "blg-1229789"
+      - "blg-1245416"
+      - "blg-1287007"
+      - "kst-1275944"
+      - "kst-1287006"
+      - "kst-36875-1"
+      - "kst-36875-2"
+      - "kst-36875-3"
+      - "kst-36875-4"
+      - "kst-36875-5"
+      - "kst-36875-6"
+      - "kst-36875-7"
+      - "kst-36875-8"
+      - "kst-36875-9"
+      - "kst-36875-A"
+      - "kst-36875-B"
+    last_seen_at: 2026-12-29T19:39:00Z
+  T1-11:
+    seen_refs:
+      - "ag-tk-2026-05-22"
+      - "ag-tk-2026-05-29"
+      - "ag-tk-2026-06-05"
+      - "ag-tk-2026-06-12"
+      - "ag-tk-2026-06-19"
+      - "ag-tk-2026-06-26"
+      - "ag-tk-2026-07-17"
+      - "ag-tk-2026-09-04"
+      - "ah-tk-20242025-147"
+      - "ah-tk-20262027-344"
+      - "ah-tk-20262027-706"
+      - "blg-1058769"
+      - "blg-1065251"
+      - "blg-1150305"
+      - "blg-1193440"
+      - "blg-1205847"
+      - "blg-1229785"
+      - "blg-1229787"
+      - "blg-1229788"
+      - "blg-1229789"
+      - "blg-1232610"
+      - "blg-1234717"
+      - "blg-1245416"
+      - "blg-1287007"
+      - "h-ek-20262027-2-14"
+      - "h-tk-20252026-29-16"
+      - "h-tk-20252026-72-8"
+      - "h-tk-20252026-90-35"
+      - "h-tk-20252026-94-22"
+      - "h-tk-20252026-96-6"
+      - "kst-1275944"
+      - "kst-1287006"
+      - "kst-21501-33-1015"
+      - "kst-21501-33-1170"
+      - "kst-22112-3584"
+      - "kst-22112-3695"
+      - "kst-22112-4056"
+      - "kst-22112-4223"
+      - "kst-32813-1464"
+      - "kst-36239-D"
+      - "kst-36733-6"
+      - "kst-36764-3"
+      - "kst-36764-C"
+      - "kst-36765-C"
+      - "kst-36800-XIII-13"
+      - "kst-36875-1"
+      - "kst-36875-2"
+      - "kst-36875-3"
+      - "kst-36875-4"
+      - "kst-36875-5"
+      - "kst-36875-6"
+      - "kst-36875-7"
+      - "kst-36875-8"
+      - "kst-36875-9"
+      - "kst-36875-A"
+      - "kst-36875-B"
+      - "kst-36890-A"
+      - "kst-36890-J"
+      - "kst-36906-6"
+      - "kst-36945-XIII-1"
+      - "kv-tk-2026Z19353"
+      - "stb-2026-189"
+      - "stcrt-2025-19086"
+      - "stcrt-2025-44990"
+      - "stcrt-2026-10649"
+      - "stcrt-2026-21297"
+      - "stcrt-2026-21303"
+      - "stcrt-2026-24023"
+    last_seen_at: 2026-12-29T19:39:00Z
+  T1-12:
+    count: 0
+    bodies: []
+    last_seen_at: 2026-12-29T19:39:00Z
+  T1-13:
+    last_seen_hash: "sha256:376e77145970bb23800a3c1dcf9272232a0ec8881d66e63c80d301aac2faf2bb"
+    last_seen_at: 2026-12-29T19:39:00Z
+  T2-01:
+    last_seen_hash: "sha256:5823a284dc3b3861d752691e0396615189314505dc9a5219b6e70d3e7f0ab788"
+    last_seen_at: 2026-12-29T19:39:00Z
+  T2-02:
+    last_seen_hash: "sha256:10c8efc24510ed63059c903804a445442219e631ada7b99ba9eda002b2af7c64"
+    last_seen_at: 2026-12-29T19:39:00Z
+  T2-03:
+    last_seen_hash: "sha256:5b9087a1c572618550b776437e5c935a51c5e561361931d08156384a7cd315b0"
+    last_seen_at: 2026-12-29T19:39:00Z
+  T2-04:
+    last_seen_hash: "sha256:1e13910baa875a878eb2a72d3f17893b63228aa2a19738c41f212f0e49ed8c0e"
+    last_seen_at: 2026-12-29T19:39:00Z
+  T2-05:
+    last_seen_hash: "sha256:93c9e3724a2a685f44356819e6557331daa6df21239bee503cecb7afd1912a95"
+    last_seen_at: 2026-12-29T19:39:00Z
+  T2-06:
+    last_seen_hash: "sha256:e812c5a1d8cfb954bb74ca0c8db347a6845efce265be9e3b9df4ed3e43e9388f"
+    last_seen_at: 2026-12-29T19:39:00Z
+  T2-07:
+    seen_refs:
+      - "https://www.eunews.it/?p=474745"
+      - "https://www.eunews.it/?p=474746"
+      - "https://www.eunews.it/?p=474714"
+      - "https://www.eunews.it/?p=474697"
+      - "https://www.eunews.it/?p=474676"
+      - "https://www.eunews.it/?p=474675"
+      - "https://www.eunews.it/?p=474662"
+      - "https://www.eunews.it/?p=474657"
+      - "https://www.eunews.it/?p=474644"
+      - "https://www.eunews.it/?p=474639"
+    last_seen_at: 2026-12-29T19:39:00Z
