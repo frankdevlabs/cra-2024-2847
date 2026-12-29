@@ -1,14 +1,10 @@
 # Document register — the SINGLE source of truth for every official document on the file.
 # sources/README.md is its *rendered* table (edit this YAML, then mirror the table; never the table alone).
 #
-# TEMPLATE NOTE: the rows below are EXAMPLE entries from the reference file 2025/0360 (COD),
-# kept to show the schema and every field in use. Replace them with your file's documents
-# (use the `register-document` skill — it appends here and renders sources/README.md).
-#
 # Field reference:
-#   id            stable institutional id (COM-…, ST-…, WK-…, CM-…, OEIL-…, EDPB-EDPS-…, ECB-…, EESC-…)
+#   id            stable institutional id (COM-…, ST-…, WK-…, CM-…, OEIL-…, EESC-…)
 #   title         quoted descriptive title
-#   body          institution: Commission | Council | Parliament | EDPB-EDPS | ECB | EESC | <Member State> | …
+#   body          institution: Commission | Council | Parliament | EESC | CoR | <Member State> | …
 #   date          ISO YYYY-MM-DD
 #   limite        bool — true for Council LIMITE documents
 #   url           authoritative URL (also: celex)
@@ -18,55 +14,252 @@
 #   local / local_cover / local_annex / local_init / local_add1…  committed file path(s)
 #   access        omit = fully public; else cite-only | screenshot-only | not-public |
 #                 public-released | public-via-register | public-via-journalist | public-via-national-parliament
-#   lead_source   credit for a Tier-2/3/external lead that surfaced the doc (name+handle, watchlist
-#                 code, tip URL+date) — set when a register run was triggered by a tip, not a Tier-1 feed
+#   lead_source   (`>-` block, optional) credit the lead that surfaced the document when it reached the
+#                 repo via something other than its own institutional feed (e.g. a T3 Bluesky tip): who/what
+#                 flagged it, the watchlist code, the tip URL + date, one clause on why it counts as the lead
 #   leading_service / mandatory_consultees / notes   prose context (notes is a `>-` block)
 
 documents:
-  - id: COM-2025-837
-    title: "Digital Omnibus — proposal for a Regulation (digital simplification: GDPR, ePrivacy, P2B, cyber)"
+  - id: REG-2024-2847
+    title: "Regulation (EU) 2024/2847 — Cyber Resilience Act"
+    body: Parliament and Council
+    date: 2024-10-23
+    limite: false
+    url: http://data.europa.eu/eli/reg/2024/2847/oj
+    celex: https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32024R2847
+    local: sources/adopted/REG-2024-2847_cyber-resilience-act_2024-10-23.pdf
+    notes: >-
+      OJ L, 20 November 2024. 71 articles, 130 recitals, 8 annexes. In force 10 December 2024. Text per subject in extracts/adopted/.
+  - id: COR-2024-90780
+    title: "Corrigendum: title"
+    body: Parliament and Council
+    date: 2024-12-05
+    limite: false
+    url: http://data.europa.eu/eli/reg/2024/2847/corrigendum/2024-12-05/oj
+    celex: https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32024R2847R(01)
+    local: sources/adopted/COR-2024-90780_title_2024-12-05.pdf
+  - id: COR-2025-90555
+    title: "Corrigendum: cross-reference in Article 64(10)"
+    body: Parliament and Council
+    date: 2025-07-02
+    limite: false
+    url: http://data.europa.eu/eli/reg/2024/2847/corrigendum/2025-07-02/oj
+    celex: https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32024R2847R(02)
+    local: sources/adopted/COR-2025-90555_art64_2025-07-02.pdf
+  - id: COR-2025-90828
+    title: "Corrigendum: number in Article 67"
+    body: Parliament and Council
+    date: 2025-10-17
+    limite: false
+    url: http://data.europa.eu/eli/reg/2024/2847/corrigendum/2025-10-17/oj
+    celex: https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32024R2847R(04)
+    local: sources/adopted/COR-2025-90828_art67_2025-10-17.pdf
+    notes: >-
+      Corrigenda R(03) and R(05) to R(08) concern other languages only and are not hosted.
+  - id: REG-2025-327
+    title: "Regulation (EU) 2025/327 — European Health Data Space"
+    body: Parliament and Council
+    date: 2025-02-11
+    limite: false
+    url: http://data.europa.eu/eli/reg/2025/327/oj
+    celex: https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32025R0327
+    local: sources/adopted/REG-2025-327_european-health-data-space_2025-02-11.pdf
+    notes: >-
+      Article 104 amends the CRA; applies from 26 March 2027.
+  - id: COM-2022-454
+    title: "Proposal for the Cyber Resilience Act"
     body: Commission
-    date: 2025-11-19
+    date: 2022-09-15
     limite: false
-    url: https://eur-lex.europa.eu/procedure/EN/2025_360
-    celex: https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:52025PC0837
-    local: sources/commission/COM-2025-837_proposal_2025-11-19.docx
-    local_annex: sources/commission/COM-2025-837_annex1-correlation-tables_2025-11-19.docx
-    leading_service: "Lead service DG CNECT; political leads EVP Virkkunen and Commissioner McGrath."
-    mandatory_consultees: European Committee of the Regions, European Central Bank, European Economic and Social Committee
+    url: https://eur-lex.europa.eu/procedure/EN/2022_272
+    celex: https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:52022PC0454
+    local: sources/commission/COM-2022-454_cra-proposal_2022-09-15.pdf
     notes: >-
-      EXAMPLE row. The proposal this reference repo tracks. Accompanied by SWD(2025) 836; base-text
-      operative extracts in extracts/commission/. Annex I = correlation tables.
-
-  - id: EDPB-EDPS-JO-2-2026
-    title: "EDPB–EDPS Joint Opinion 2/2026 on the Digital Omnibus"
-    body: EDPB-EDPS
-    date: 2026-02-10
+      Accompanied by SEC(2022) 321, SWD(2022) 282 and SWD(2022) 283.
+  - id: DR-2022-30
+    title: "Delegated Regulation (EU) 2022/30 — cybersecurity of radio equipment"
+    body: Commission
+    date: 2021-10-29
     limite: false
-    url: https://www.edpb.europa.eu/our-work-tools/our-documents/edpbedps-joint-opinion/edpb-edps-joint-opinion-22026-proposal_en
-    local: sources/edpb-edps/EDPB-EDPS-JO-2-2026_opinion_2026-02-10.pdf
+    url: http://data.europa.eu/eli/reg_del/2022/30/oj
+    celex: https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32022R0030
+    local: sources/adopted/DR-2022-30_radio-equipment_2021-10-29.pdf
     notes: >-
-      EXAMPLE row (advisory-body opinion). Digest: docs/advisory/edpb-edps-jo-2-2026.md.
-
-  - id: ST-9547-2026
-    title: "Presidency revised compromise text (GDPR, ePrivacy, cookies, P2B, cyber)"
-    body: Council
-    date: 2026-05-21
-    limite: true
-    access: public-via-national-parliament
-    register: https://data.consilium.europa.eu/doc/document/ST-9547-2026-INIT/en/pdf   # 404 until released
-    national_parliament: https://www.parlament.gv.at/gegenstand/XXVIII/EU/73322
-    local: sources/council/ST-9547-2026_council-presidency-compromise_2026-05-21.pdf
+      Law before the CRA. Applies since 1 August 2025; repealed with effect from 11 December 2027.
+  - id: DR-2025-1535
+    title: "Delegated Regulation (EU) 2025/1535 — two- and three-wheel vehicles excluded"
+    body: Commission
+    date: 2025-07-29
+    limite: false
+    url: http://data.europa.eu/eli/reg_del/2025/1535/oj
+    celex: https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32025R1535
+    local: sources/commission/DR-2025-1535_vehicles_2025-07-29.pdf
     notes: >-
-      EXAMPLE row (Council LIMITE compromise text). Operative text in extracts/council/ (the shipped
-      example set). Shows the LIMITE provenance fields (register + national_parliament + access).
-
-  - id: OEIL-2025-0360
-    title: "Procedure file 2025/0360(COD) — Simplification of the digital legislative framework"
+      OJ L, 29 October 2025.
+  - id: IR-2025-2392
+    title: "Implementing Regulation (EU) 2025/2392 — descriptions of important and critical products"
+    body: Commission
+    date: 2025-11-28
+    limite: false
+    url: http://data.europa.eu/eli/reg_impl/2025/2392/oj
+    celex: https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32025R2392
+    local: sources/commission/IR-2025-2392_product-descriptions_2025-11-28.pdf
+    notes: >-
+      OJ L, 1 December 2025.
+  - id: DR-2026-881
+    title: "Delegated Regulation (EU) 2026/881 — delaying the spread of notifications"
+    body: Commission
+    date: 2025-12-11
+    limite: false
+    url: http://data.europa.eu/eli/reg_del/2026/881/oj
+    celex: https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32026R0881
+    local: sources/commission/DR-2026-881_delaying-notifications_2025-12-11.pdf
+    notes: >-
+      OJ L, 20 April 2026; in force 10 May 2026.
+  - id: COM-2025-1023
+    title: "Proposal to revise the medical devices rules"
+    body: Commission
+    date: 2025-12-16
+    limite: false
+    url: https://eur-lex.europa.eu/procedure/EN/2025_404
+    celex: https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:52025PC1023
+    local: sources/commission/COM-2025-1023_medical-devices_2025-12-16.pdf
+    notes: >-
+      2025/0404 (COD). In scope only for the articles that use CRA terms.
+  - id: DR-2026-339
+    title: "Delegated Regulation (EU) 2026/339 — repeal of Delegated Regulation (EU) 2022/30"
+    body: Commission
+    date: 2026-02-16
+    limite: false
+    url: http://data.europa.eu/eli/reg_del/2026/339/oj
+    celex: https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32026R0339
+    local: sources/commission/DR-2026-339_repeal-red-2022-30_2026-02-16.pdf
+    notes: >-
+      OJ L, 29 April 2026.
+  - id: FAQ-CRA
+    title: "Questions and answers on the implementation of the CRA, version 1.4"
+    body: Commission
+    date: 2026-09-04
+    limite: false
+    url: https://digital-strategy.ec.europa.eu/en/library/cyber-resilience-act-implementation-frequently-asked-questions
+    local: sources/commission/FAQ-CRA-v1.4_2026-09-04.pdf
+    notes: >-
+      Not binding. Version 1.0 is of 3 December 2025. A new version replaces the hosted file.
+  - id: COM-2026-590
+    title: "Proposal for a Public Procurement Act"
+    body: Commission
+    date: 2026-09-09
+    limite: false
+    url: https://eur-lex.europa.eu/procedure/EN/2026_265
+    celex: https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:52026PC0590
+    local: sources/commission/COM-2026-590_public-procurement-act_2026-09-09.pdf
+    notes: >-
+      2026/0265 (COD). In scope only for Article 147(11), which deletes Article 5 CRA, and Article 68.
+  - id: ID-2026-7861
+    title: "Implementing Decision C(2026) 7861 — new deadlines for standards"
+    body: Commission
+    date: 2026-11-10
+    limite: false
+    url: https://ec.europa.eu/transparency/documents-register/api/files/C%282026%297861_0/de00000001090398
+    local: sources/commission/ID-2026-7861_standardisation-deadlines_2026-11-10.pdf
+    notes: >-
+      Amends C(2025) 618 (request M/606).
+  - id: ID-2026-7861-ANNEX
+    title: "Annex to C(2026) 7861 — the 41 standards and their deadlines"
+    body: Commission
+    date: 2026-11-10
+    limite: false
+    url: https://ec.europa.eu/transparency/documents-register/api/files/C%282026%297861_1/de00000001090401
+    local: sources/commission/ID-2026-7861_standardisation-deadlines-annex_2026-11-10.pdf
+  - id: GL-2026-6013
+    title: "Guidance on the Cyber Resilience Act, C/2026/6013"
+    body: Commission
+    date: 2026-11-17
+    limite: false
+    url: http://data.europa.eu/eli/C/2026/6013/oj
+    celex: https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:52026XC06013
+    local: sources/commission/GL-2026-6013_guidance_2026-11-17.pdf
+    notes: >-
+      First published by the Commission on 27 July 2026 as C(2026) 5252. Not binding.
+  - id: TA-10-2026-0433
+    title: "Parliament position on medical devices, P10_TA(2026)0433"
     body: Parliament
-    date: 2026-01-19
+    date: 2026-12-16
     limite: false
-    url: https://oeil.europarl.europa.eu/oeil/en/procedure-file?reference=2025/0360(COD)
+    url: https://www.europarl.europa.eu/doceo/document/TA-10-2026-0433_EN.html
+    local: sources/parliament/TA-10-2026-0433_medical-devices-position_2026-12-16.pdf
     notes: >-
-      EXAMPLE row (Parliament procedure file — link-only, no committed file). Joint committee
-      responsible (Rule 59): ITRE + LIBE; opinions JURI + IMCO.
+      2025/0404 (COD). In scope only for the articles that use CRA terms.
+  - id: EDPS-2022-CRA
+    title: "EDPS opinion on the CRA proposal (summary)"
+    body: EDPS
+    date: 2022-11-09
+    limite: false
+    url: https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:52022XX1129(01)
+    access: cite-only
+    notes: >-
+      OJ C 452, 29 November 2022, p. 23.
+  - id: CES-2022-4103
+    title: "EESC opinion on the CRA proposal"
+    body: EESC
+    date: 2022-12-14
+    limite: false
+    url: https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:52022AE4103
+    access: cite-only
+    notes: >-
+      OJ C 100, 16 March 2023, p. 101. Adopted with 177 votes in favour, none against.
+  - id: BLG-1229785
+    title: "Feasibility test by the RDI (uitvoeringstoets)"
+    body: Netherlands
+    date: 2025-03-31
+    limite: false
+    url: https://zoek.officielebekendmakingen.nl/blg-1229785.html
+    local: sources/member-states/BLG-1229785_rdi-uitvoeringstoets_2025-03-31.pdf
+    notes: >-
+      Annex to the explanatory memorandum.
+  - id: BLG-1229786
+    title: "Feasibility scan by the NCSC (quick scan)"
+    body: Netherlands
+    date: 2025-04-08
+    limite: false
+    url: https://zoek.officielebekendmakingen.nl/blg-1229786.html
+    local: sources/member-states/BLG-1229786_ncsc-quick-scan_2025-04-08.pdf
+    notes: >-
+      Annex to the explanatory memorandum.
+  - id: KST-36875-3
+    title: "Explanatory memorandum to bill 36875 (memorie van toelichting)"
+    body: Netherlands
+    date: 2025-12-18
+    limite: false
+    url: https://zoek.officielebekendmakingen.nl/kst-36875-3.html
+    local: sources/member-states/KST-36875-3_memorie-van-toelichting_2025-12-18.pdf
+  - id: KST-36875-10
+    title: "Report of the debate in the Tweede Kamer (wetgevingsoverleg)"
+    body: Netherlands
+    date: 2026-09-07
+    limite: false
+    url: https://zoek.officielebekendmakingen.nl/kst-1275944.html
+    local: sources/member-states/KST-36875-10_wetgevingsoverleg_2026-09-07.pdf
+  - id: KST-36875-A
+    title: "Bill 36875 as adopted by the Tweede Kamer (gewijzigd voorstel van wet)"
+    body: Netherlands
+    date: 2026-09-10
+    limite: false
+    url: https://zoek.officielebekendmakingen.nl/kst-36875-A.html
+    local: sources/member-states/KST-36875-A_gewijzigd-voorstel_2026-09-10.pdf
+  - id: KST-36875-B
+    title: "Questions from the Eerste Kamer committees (verslag)"
+    body: Netherlands
+    date: 2026-11-03
+    limite: false
+    url: https://zoek.officielebekendmakingen.nl/kst-36875-B.html
+    local: sources/member-states/KST-36875-B_verslag_2026-11-03.pdf
+  - id: KST-36875-C
+    title: "Government reply (nota naar aanleiding van het verslag)"
+    body: Netherlands
+    date: 2026-12-14
+    limite: false
+    url: https://zoek.officielebekendmakingen.nl/kst-1287006.html
+    local: sources/member-states/KST-36875-C_nota-nav-verslag_2026-12-14.pdf
+    notes: >-
+      Published on 22 December 2026.
