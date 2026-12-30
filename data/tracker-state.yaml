@@ -5,7 +5,7 @@
 # same T1-*/T2-*/T3-* codes. STATUS.md's "As of" date = this file's `last_run`.
 #
 # Ships EMPTY — the first tracker run populates it. Nothing to seed by hand.
-last_run: 2026-12-29T19:39:00Z
+last_run: 2026-12-30T17:23:35Z
 sources:
   T1-01:
     seen_refs:
@@ -26,31 +26,31 @@ sources:
       - "52026IP0022"
       - "52026PC0590"
       - "52026XC06013"
-    last_seen_at: 2026-12-29T19:39:00Z
+    last_seen_at: 2026-12-30T17:23:35Z
   T1-02:
-    last_seen_hash: "sha256:13eb0655e5aa31636dc35060e8cdcedbf0052bba6896677d86d8b1bb01a490cf"
-    last_seen_at: 2026-12-29T19:39:00Z
+    last_seen_hash: "sha256:94ef5f8ea707f193cee6ef44f682c2586adf46a8c9a85ec13383251a320f8dd2"
+    last_seen_at: 2026-12-30T17:23:35Z
   T1-03:
-    last_seen_hash: "sha256:a58b4e3879291f19b07e8f3479a856505aae9d0038e9c5b8cf45d30dd581cce3"
-    last_seen_at: 2026-12-29T19:39:00Z
+    last_seen_hash: "sha256:61e54638435727037f93887758de617ed88800019dd44dba7ed1697060f2ad01"
+    last_seen_at: 2026-12-30T17:23:35Z
   T1-04:
-    last_seen_hash: "sha256:e9b5f40c9003eb2b68f4188736083dca2cbec4d927fca1039d5749bed681c9b3"
-    last_seen_at: 2026-12-29T19:39:00Z
+    last_seen_hash: "sha256:a6a8194c998be31dd3975563f8caef7b1159d026fbdbc67fe9a953ef7d299f07"
+    last_seen_at: 2026-12-30T17:23:35Z
   T1-05:
-    last_seen_hash: "sha256:b054d51aa48aeb0b2c95a76faa697e5333acc90436da51c57d7be6c6655fa910"
-    last_seen_at: 2026-12-29T19:39:00Z
+    last_seen_hash: "sha256:93f2ed0bee1cd070866b44c4c66c77812987311217cddccf902f4149a26f5983"
+    last_seen_at: 2026-12-30T17:23:35Z
   T1-06:
-    last_seen_hash: "sha256:38bf64889210e2a1f5a2fed2f6e026e04097aa6f2c163fa7ee7b6951d1b96056"
-    last_seen_at: 2026-12-29T19:39:00Z
+    last_seen_hash: "sha256:4da8947a7b72938e68b3135b7503d30e90f90f46dc828c6d3f20baf022d491b0"
+    last_seen_at: 2026-12-30T17:23:35Z
   T1-07:
-    last_seen_hash: "sha256:a33fad21232410e2865f7aa1ff3bdc72123ac1aca4c5606fc14bf4ec92e1324b"
-    last_seen_at: 2026-12-29T19:39:00Z
+    last_seen_hash: "sha256:67bf6aecdd808b5f28de05575fc9245ff78d232e5acfe9c13f19b87a8925f3e1"
+    last_seen_at: 2026-12-30T17:23:35Z
   T1-08:
-    last_seen_hash: "sha256:09f871e43067962b30af6d630fa453a8d43a3acbb20be1b5f1050c498446e02f"
-    last_seen_at: 2026-12-29T19:39:00Z
+    last_seen_hash: "sha256:1d3440c59c491ae367c1fe03825d5c8af75ad3e80b9cc61f3674f5e56d0d5c2d"
+    last_seen_at: 2026-12-30T17:23:35Z
   T1-09:
     last_seen_hash: "sha256:117bdd338120cc4ddd49ac6ff8e5e19ec8edfea45a0394c2a91d2f87bbea9369"
-    last_seen_at: 2026-12-29T19:39:00Z
+    last_seen_at: 2026-12-30T17:23:35Z
   T1-10:
     seen_refs:
       - "blg-1229785"
@@ -73,7 +73,7 @@ sources:
       - "kst-36875-9"
       - "kst-36875-A"
       - "kst-36875-B"
-    last_seen_at: 2026-12-29T19:39:00Z
+    last_seen_at: 2026-12-30T17:23:35Z
   T1-11:
     seen_refs:
       - "ag-tk-2026-05-22"
@@ -144,42 +144,42 @@ sources:
       - "stcrt-2026-21297"
       - "stcrt-2026-21303"
       - "stcrt-2026-24023"
-    last_seen_at: 2026-12-29T19:39:00Z
+    last_seen_at: 2026-12-30T17:23:35Z
   T1-12:
     count: 0
     bodies: []
-    last_seen_at: 2026-12-29T19:39:00Z
+    last_seen_at: 2026-12-30T17:23:35Z
   T1-13:
-    last_seen_hash: "sha256:376e77145970bb23800a3c1dcf9272232a0ec8881d66e63c80d301aac2faf2bb"
-    last_seen_at: 2026-12-29T19:39:00Z
+    last_seen_hash: "sha256:4537548d1e3ce94ab1daaa811ecd706d0c964fe5becba9671335d6cc78619cc0"
+    last_seen_at: 2026-12-30T17:23:35Z
   T2-01:
-    last_seen_hash: "sha256:5823a284dc3b3861d752691e0396615189314505dc9a5219b6e70d3e7f0ab788"
-    last_seen_at: 2026-12-29T19:39:00Z
+    last_seen_hash: "sha256:35cd9d438373f97b94066aef4a5624ec6f6d560b4681410d0c1151cee0f3087e"
+    last_seen_at: 2026-12-30T17:23:35Z
   T2-02:
-    last_seen_hash: "sha256:10c8efc24510ed63059c903804a445442219e631ada7b99ba9eda002b2af7c64"
-    last_seen_at: 2026-12-29T19:39:00Z
+    last_seen_hash: "sha256:acd7e0725dce2f7ecfe175300a3a2d0b7a0c0280c86ad29699d1531d69ae3d1e"
+    last_seen_at: 2026-12-30T17:23:35Z
   T2-03:
-    last_seen_hash: "sha256:5b9087a1c572618550b776437e5c935a51c5e561361931d08156384a7cd315b0"
-    last_seen_at: 2026-12-29T19:39:00Z
+    last_seen_hash: "sha256:b7b3050842a15fb6ac72c644bbef235436353468ba9bebf474bcdad082a0f7ef"
+    last_seen_at: 2026-12-30T17:23:35Z
   T2-04:
-    last_seen_hash: "sha256:1e13910baa875a878eb2a72d3f17893b63228aa2a19738c41f212f0e49ed8c0e"
-    last_seen_at: 2026-12-29T19:39:00Z
+    last_seen_hash: "sha256:5689cb9c8d6db30a3e5168d3ee873a7238eeed70b9f6826d84a01fabe65742bf"
+    last_seen_at: 2026-12-30T17:23:35Z
   T2-05:
-    last_seen_hash: "sha256:93c9e3724a2a685f44356819e6557331daa6df21239bee503cecb7afd1912a95"
-    last_seen_at: 2026-12-29T19:39:00Z
+    last_seen_hash: "sha256:e8228e5f7e16fbf612032c98360ed77951d63fdb4282e89099763780145ae29d"
+    last_seen_at: 2026-12-30T17:23:35Z
   T2-06:
-    last_seen_hash: "sha256:e812c5a1d8cfb954bb74ca0c8db347a6845efce265be9e3b9df4ed3e43e9388f"
-    last_seen_at: 2026-12-29T19:39:00Z
+    last_seen_hash: "sha256:bfa473edf6f76ba9bdc50cdf1dba5097eadf79f95a3dcc8990209dabf5f3dee7"
+    last_seen_at: 2026-12-30T17:23:35Z
   T2-07:
     seen_refs:
+      - "https://www.eunews.it/?p=474675"
+      - "https://www.eunews.it/?p=474676"
+      - "https://www.eunews.it/?p=474697"
+      - "https://www.eunews.it/?p=474714"
       - "https://www.eunews.it/?p=474745"
       - "https://www.eunews.it/?p=474746"
-      - "https://www.eunews.it/?p=474714"
-      - "https://www.eunews.it/?p=474697"
-      - "https://www.eunews.it/?p=474676"
-      - "https://www.eunews.it/?p=474675"
-      - "https://www.eunews.it/?p=474662"
-      - "https://www.eunews.it/?p=474657"
-      - "https://www.eunews.it/?p=474644"
-      - "https://www.eunews.it/?p=474639"
-    last_seen_at: 2026-12-29T19:39:00Z
+      - "https://www.eunews.it/?p=474771"
+      - "https://www.eunews.it/?p=474778"
+      - "https://www.eunews.it/?p=474803"
+      - "https://www.eunews.it/?p=474804"
+    last_seen_at: 2026-12-30T17:23:35Z
