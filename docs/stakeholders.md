@@ -18,8 +18,11 @@
 - **Linux Foundation**, June 2026: a survey of 843 people. 66% know the CRA slightly or not at all, against 62% in 2025. 32% of
   manufacturers make a software bill of materials for all their products —
   [report](https://www.linuxfoundation.org/hubfs/Research%20Reports/lfr_2026_cra_awareness_report_060826.pdf).
-- **Eclipse Foundation** and its Open Regulatory Compliance working group: help projects to comply, with a free learning platform since
-  June 2026 — [news](https://newsroom.eclipse.org/node/43951) · [working group](https://orcwg.org/).
+- **Eclipse Foundation** and its **Open Regulatory Compliance (ORC) working group**: help projects to comply, with a free learning
+  platform since June 2026. The group's **Cyber Resilience SIG** (co-led by Dirk-Willem van Gulik, Apache Software Foundation, and Timo
+  Perälä, Nokia) formalises its work on the CRA and publishes open deliverables for the open-source [steward role](provisions/open-source.md) —
+  an SBOM white paper, a vulnerability-management specification, and a security policy for stewards —
+  [news](https://newsroom.eclipse.org/node/43951) · [working group](https://orcwg.org/) · [CRA resources](https://orcwg.org/cra/resources/).
 
 ## Certification and accreditation
 
