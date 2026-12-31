@@ -8,7 +8,7 @@ Who implements the act now, and how the institutions stood in the negotiations. 
 | Actor | Task | Line so far |
 |---|---|---|
 | **European Commission** | Delegated and implementing acts, guidance, request for standards — [pipeline](pipeline.md) | Holds the start dates; gave the standards bodies more time on 10 November 2026 |
-| **ENISA** | Runs the reporting platform; receives the reports — [Article 16](../extracts/adopted/REG-2024-2847_reporting-art14-17.md#article-16) | Platform live since 11 September 2026 |
+| **ENISA** | Runs the reporting platform; receives the reports — [Article 16](../extracts/adopted/REG-2024-2847_reporting-art14-17.md#article-16) | Platform live since 11 September 2026; upgraded to v1.6 on 15 December 2026 |
 | **CSIRTs designated as coordinator** | Receive reports and pass them on — [Article 14(7)](../extracts/adopted/REG-2024-2847_reporting-art14-17.md#article-14-7) | Netherlands: the NCSC |
 | **Market surveillance authorities** | Supervise products and impose fines — [Article 52](../extracts/adopted/REG-2024-2847_market-surveillance-art52-60.md#article-52) | Netherlands: the RDI, once the [act](netherlands.md) is in force. Germany: the BSI |
 | **Notifying authorities** | Assess and notify assessment bodies — [Article 36](../extracts/adopted/REG-2024-2847_notified-bodies-art35-51.md#article-36) | No body is notified — [page](provisions/notified-bodies.md) |

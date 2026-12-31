@@ -5,7 +5,7 @@
 ## Where it stands
 
 - **CRA:** the duty applies since **11 September 2026**, also for products sold earlier.
-- **ENISA:** its single reporting platform is [live since 11 September 2026](https://www.enisa.europa.eu/news/the-cra-single-reporting-platform-is-launched) at [portal.cra-srp.enisa.europa.eu](https://portal.cra-srp.enisa.europa.eu/).
+- **ENISA:** its single reporting platform is [live since 11 September 2026](https://www.enisa.europa.eu/news/the-cra-single-reporting-platform-is-launched) at [portal.cra-srp.enisa.europa.eu](https://portal.cra-srp.enisa.europa.eu/); [upgraded to version 1.6 on 15 December 2026](https://www.enisa.europa.eu/topics/product-security/vulnerability-services/eu-incident-response-and-cyber-crisis-management/single-reporting-platform-srp) (what changed is not yet documented; the guidance is being updated).
 - **Commission:** the rules on holding back a notification are final — [Delegated Regulation (EU) 2026/881](../../extracts/implementation/DR-2026-881_delaying-notifications-art14_final.md#article-3). No implementing act on the format of notifications has been adopted.
 - **Netherlands:** the national desk is at the NCSC. The [implementing act](../netherlands.md) is still in the Eerste Kamer, so fines are not yet possible.
 - **Medical devices:** have their own proposal. Commission: 30 days. Parliament: 24 hours — [below](#medical-devices).
@@ -79,6 +79,7 @@ The Commission wants one entry point for incident reports under several laws, bu
 
 ## History
 
+- **15 December 2026:** ENISA upgrades the single reporting platform to [version 1.6](https://www.enisa.europa.eu/topics/product-security/vulnerability-services/eu-incident-response-and-cyber-crisis-management/single-reporting-platform-srp); the content of the change is not yet documented.
 - **16 December 2026:** Parliament wants 24 hours for medical devices — [text](../../extracts/proposals/TA-10-2026-0433_mdr-cyber-reporting.md#article-87a).
 - **21 October 2026:** Council mandate on the digital omnibus, ST 14756/26.
 - **11 September 2026:** the duty starts to apply; the platform goes live.
