@@ -34,7 +34,7 @@ yet, and the **Dutch implementing act** is still in the Eerste Kamer. History: [
 
 ### ENISA — runs the single reporting platform
 - **Stage:** **Platform live**; makers report there — [portal](https://portal.cra-srp.enisa.europa.eu/) · [page](docs/provisions/reporting-srp.md).
-- **Latest act:** Launch of the platform (11 September 2026) — [news](https://www.enisa.europa.eu/news/the-cra-single-reporting-platform-is-launched).
+- **Latest act:** Platform [upgraded to version 1.6](https://www.enisa.europa.eu/topics/product-security/vulnerability-services/eu-incident-response-and-cyber-crisis-management/single-reporting-platform-srp) (15 December 2026; what changed not yet documented), after the [launch](https://www.enisa.europa.eu/news/the-cra-single-reporting-platform-is-launched) on 11 September 2026.
 - **Owner:** ENISA, with the national CSIRTs designated as coordinator.
 - **Position:** Open-source stewards report from **11 December 2027**, not earlier — [open source](docs/provisions/open-source.md).
 - **Next:** First trend report, within 24 months of the start of the reporting duty ([Article 17(3)](extracts/adopted/REG-2024-2847_reporting-art14-17.md#article-17-3)).

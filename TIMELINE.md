@@ -74,4 +74,5 @@
 | 2026-12-10 | Commission proposes the European Product Act; the CRA might be aligned later | [related instruments](docs/instruments/related-instruments.md) |
 | 2026-12-11 | Target date for enough notified bodies passes with none listed | [Article 35(2)](extracts/adopted/REG-2024-2847_notified-bodies-art35-51.md#article-35-2) · [page](docs/provisions/notified-bodies.md) |
 | 2026-12-14 | **Netherlands: government answers the Eerste Kamer**, 36875 C | [text](extracts/transposition-nl/KST-36875-C_nota-naar-aanleiding-van-het-verslag.md) · [source](https://zoek.officielebekendmakingen.nl/kst-1287006.html) |
+| 2026-12-15 | ENISA upgrades the single reporting platform to version 1.6 | [ENISA](https://www.enisa.europa.eu/topics/product-security/vulnerability-services/eu-incident-response-and-cyber-crisis-management/single-reporting-platform-srp) |
 | 2026-12-16 | Parliament's position on medical devices: report within 24 hours, CRA requirements for connected devices | [text](extracts/proposals/TA-10-2026-0433_mdr-cyber-reporting.md#article-87a) · [source](https://www.europarl.europa.eu/doceo/document/TA-10-2026-0433_EN.html) |
