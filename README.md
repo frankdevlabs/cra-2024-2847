@@ -12,7 +12,8 @@ The tracker follows how the act is put into practice.
 > **Scope.** This repo tracks **one file only: `2022/0272 (COD)`** — Commission proposal **COM(2022) 454 final** of 2022-09-15, now
 > Regulation (EU) 2024/2847 — its implementation, and changes to it by other acts.
 > It is **not** NIS2 or the Dutch Cyberbeveiligingswet, the Cybersecurity Act 2 (`2026/0011`), the digital omnibus (`2025/0360`) or the
-> European Product Act (`2026/0390`). The last two have their own trackers.
+> European Product Act (`2026/0390`). The last two have their own trackers, and so has
+> the [Digital Operational Resilience Act (DORA)](https://github.com/frankdevlabs/dora-2022-2554) for the financial sector.
 > See [`tracker.yaml`](tracker.yaml) (`file_id` vs `keep_apart`).
 
 **Current status (high level):** The CRA is **in force** since **10 December 2024**. Makers must report exploited vulnerabilities and severe incidents since
