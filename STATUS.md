@@ -7,7 +7,7 @@
 | **Legal basis** | Article 114 TFEU |
 | **Applies / transposes from** | Notified bodies **11 June 2026**; reporting **11 September 2026**; everything else **11 December 2027** |
 | **Latest live workstream** | Implementation: **0 consultations open**, **6 texts final**, **0 of 41 standards cited**, **0 notified bodies** — [pipeline](docs/pipeline.md) · [what the act changed](docs/what-changed.md) |
-| **As of** | **30 December 2026** (= `data/tracker-state.yaml` `last_run`) |
+| **As of** | **31 December 2026** (= `data/tracker-state.yaml` `last_run`) |
 
 > Living snapshot — **not legal advice** ([`DISCLAIMER.md`](DISCLAIMER.md)). The act is sourced from the Official Journal, the pipeline from
 > the Commission, CEN-CENELEC and NANDO, the Dutch bill from officielebekendmakingen.nl and the Eerste Kamer. Guidance is not binding.
