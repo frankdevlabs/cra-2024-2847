@@ -7,6 +7,7 @@
 - **EU:** **no notified body** is listed for the CRA in the Commission's [NANDO database](https://webgate.ec.europa.eu/single-market-compliance-space/notified-bodies/notified-body-list?filter=legislationId:167953,notificationStatusId:1) on 29 December 2026. The rules apply since 11 June 2026.
 - **Netherlands:** cannot notify anyone until the [implementing act](../netherlands.md) is in force. The Raad voor Accreditatie already assesses candidates; BSI has a [pre-accreditation for modules B and H](https://www.bsigroup.com/en-GB/insights-and-media/media-centre/press-releases/2026/october/bsi-achieves-cyber-resilience-act-pre-accreditation/) (3 November 2026). That is not a notification.
 - **Germany:** its [implementing act](https://www.recht.bund.de/bgbl/1/2026/355/VO.html) is published (25 November 2026). The BSI is notifying authority.
+- **Competence:** ENISA's [Technical Competence Requirements for CRA Notified Bodies](https://www.enisa.europa.eu/publications/technical-competence-requirements-for-cra-notified-bodies) (4 June 2026) set out the experience and training a body's personnel need to be notified; product-specific competence still depends on the [standards](conformity-standards.md) under development.
 
 ## Current law
 
@@ -36,3 +37,4 @@ Text: [Article 35(2)](../../extracts/adopted/REG-2024-2847_notified-bodies-art35
 
 - **11 December 2026:** the target date of Article 35(2) passes.
 - **11 June 2026:** the chapter on notified bodies starts to apply.
+- **4 June 2026:** ENISA publishes the [Technical Competence Requirements for CRA Notified Bodies](https://www.enisa.europa.eu/publications/technical-competence-requirements-for-cra-notified-bodies).
